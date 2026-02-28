@@ -1,1 +1,5 @@
-streamlit, pandas, plotly, google-cloud-bigquery, pandas-gbq
+streamlit
+pandas
+plotly
+google-cloud-bigquery
+pandas-gbq
