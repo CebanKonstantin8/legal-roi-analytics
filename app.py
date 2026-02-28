@@ -12,7 +12,8 @@ if "gcp_service_account" in st.secrets:
     credentials = service_account.Credentials.from_service_account_info(info)
     client = bigquery.Client(credentials=credentials, project=info["project_id"])
 else:
-client = bigquery.Client()
+    # THIS LINE MUST BE INDENTED (4 SPACES)
+    client = bigquery.Client()
 st.set_page_config(page_title="Swans Legal Analytics", layout="wide")
 
 st.title("⚖️ Law Firm Growth Engine: Marketing ROI")
